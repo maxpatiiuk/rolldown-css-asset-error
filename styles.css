@@ -1,0 +1,15 @@
+@font-face {
+  font-family: 'RealFont';
+  /** Real binary font file causes UNLOADABLE_DEPENDENCY */
+  src: url('./RealFont.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'NotAFont';
+  /** Fake non-binary font does not fails build */
+  src: url('./NotAFont.woff2') format('woff2');
+}
+body {
+  font-family: 'RealFont', sans-serif;
+  /** SVG causes PARSE_ERROR */
+  background-image: url('./test.svg');
+}

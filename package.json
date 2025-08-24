@@ -1,0 +1,9 @@
+{
+  "type": "module",
+  "scripts": {
+    "build": "rolldown -c"
+  },
+  "devDependencies": {
+    "rolldown": "^1.0.0-beta.33"
+  }
+}
